@@ -13,7 +13,7 @@ This repository contains the completed assignment for the **Frontend Web Develop
 
 ## Live Demo
 
-You can view the live webpage https://simpotel-assignment-eta.vercel.app/ 
+You can view the live webpage (https://simplotel-task-front-end-web-develo.vercel.app/) 
 
 **Note:** The live link is hosted using Vercel .
 
