@@ -1,0 +1,61 @@
+/* Responsive */
+@media (max-width: 992px) {
+    .gallery-section {
+        flex-direction: column;
+        padding: 2rem 4vw;
+    }
+
+    .gallery-left,
+    .gallery-right {
+        width: 100%;
+    }
+
+    .gallery-right {
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-left {
+        flex: 1 1 100%;
+        padding: 10vw 4vw;
+    }
+
+    .hero-left h1 {
+        font-size: 2rem;
+    }
+
+    .hero-left p {
+        font-size: 0.95rem;
+    }
+
+    .nav ul li:not(:last-child) {
+        display: none;
+    }
+
+    .nav {
+        justify-content: end;
+    }
+
+    .nav ul {
+        justify-content: end;
+    }
+
+    .hero-section {
+        min-height: auto;
+    }
+
+    .gallery-right .text-box {
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .gallery-right .text-box h2 {
+        font-size: 1.5rem;
+    }
+
+    .gallery-right .text-box a {
+        font-size: 0.9rem;
+    }
+}
